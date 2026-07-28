@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/smarthealthtracker/app/globals.css"],"sourcesContent":["* {\n   margin: 0;\n   padding: 0;\n}\n\n:root{\n    --col1: #ffc20e;\n    --bg: #0a0a0a;\n    --surface: #121212;\n    --surface-2: #1a1a1a;\n    --text: #ffffff;\n    --muted: #d0d0d0;\n    --border: #2a2a2a;\n    --shadow: rgba(0, 0, 0, 0.4);\n}\n\n[data-theme=\"light\"]{\n    --bg: #f5f7fb;\n    --surface: #ffffff;\n    --surface-2: #f1f3f8;\n    --text: #1b1f2a;\n    --muted: #4a5161;\n    --border: #d9dfec;\n    --shadow: rgba(0, 0, 0, 0.08);\n}\n\nbody{\n    background-color: var(--bg);\n    color: var(--text);\n}\n\n.mainhead1{\n    -webkit-text-stroke: 1px var(--col1);\n    color: transparent;\n    font-size: 11rem;\n    font-weight: 250;\n    text-align: center;\n}\n\n::-webkit-scrollbar {\n  width: 4px;\n}\n\n::-webkit-scrollbar-thumb {\n  border-radius: 10px;\n  background-color: var(--col1);\n  box-shadow: inset 0 0 6px rgba(0,0,0,.5);\n}"],"names":[],"mappings":"AAAA;;;;;AAKA;;;;;;;;;;;AAWA;;;;;;;;;;AAUA;;;;;AAKA;;;;;;;;AAQA;;;;AAIA"}}]
+}

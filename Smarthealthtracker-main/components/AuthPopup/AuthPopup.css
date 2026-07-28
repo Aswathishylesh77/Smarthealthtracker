@@ -1,0 +1,109 @@
+.popup{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    background-color: rgb(0, 0, 0);
+    
+}
+
+.authform{
+    display: flex;
+    /* align-items: center; */
+    background-color: black;
+    width: 50%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.354);
+    height: 70%;
+}
+
+.authform .left{
+    width: 50%;
+    /* height: 100%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.authform .left img{
+    /* width: 100%;
+    max-height: 100%;
+    object-fit: contain; */
+   
+    width: 100%;       /* fill the width of the left container */
+    height: 70%;      /* fill the height of the left container */
+    object-fit: cover; /* make it cover the area without stretching */
+}
+
+
+.authform .right{
+    /* background-color: var(--col1); */
+    width: 50%;
+    height: 100%;
+    border-left: 1px solid var(--col1);
+    padding: 20px;
+    overflow: scroll;
+}
+
+.authform .right h1{
+    color: var(--col1);
+    font-size: 20px;
+    font-weight: 300;
+    text-align: center;
+    margin: 10px 0px;
+}
+
+.authform .right form{
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.authform p{
+    margin: 10px 0px;
+}
+
+.authform .form_input_leftright{
+    display: flex;
+    gap: 10px;
+}
+
+.authform .right form input{
+    /* background-color: aqua; */
+}
+
+ .popup .close{
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    border-radius: 50%;
+    line-height: 0;
+}
+
+.adminLoginRow {
+    text-align: center;
+    margin-top: 6px !important;
+}
+
+.adminLoginBtn {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--col1);
+    background: transparent;
+    color: var(--col1);
+    cursor: pointer;
+    opacity: 0.85;
+}
+
+.adminLoginBtn:hover {
+    opacity: 1;
+    background: rgba(255, 194, 14, 0.12);
+}
